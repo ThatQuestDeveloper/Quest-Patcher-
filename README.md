@@ -1,9 +1,9 @@
 # Quest Patcher++ Proprietary Distribution License
 
-**Copyright © 2026 ddhxc. All Rights Reserved.**
+**Copyright © 2026 ThatQuestDeveloper. All Rights Reserved.**
 
 **Project:** Quest Patcher++  
-**Copyright Holder:** ddhxc  
+**Copyright Holder:** ThatQuestDeveloper  
 **License Version:** 1.0  
 **License Type:** Proprietary / Restricted Distribution
 
@@ -11,7 +11,7 @@
 
 ## 1. Ownership and Copyright
 
-Quest Patcher++, including its original source code, application structure, interface design, branding, documentation, and original project materials, is the intellectual property of **ddhxc**.
+Quest Patcher++, including its original source code, application structure, interface design, branding, documentation, and original project materials, is the intellectual property of **ThatQuestDeveloper**.
 
 All rights, title, and interest in the original work remain with the copyright holder.
 
@@ -33,7 +33,7 @@ All permitted redistribution must preserve the original copyright notices, licen
 
 ## 3. Prohibited Activities
 
-Without prior written authorization from ddhxc, you are strictly prohibited from:
+Without prior written authorization from ThatQuestDeveloper, you are strictly prohibited from:
 
 - Modifying, editing, altering, or adapting the original source code.
 - Creating modified versions, derivative works, or unofficial altered releases.
@@ -56,7 +56,7 @@ Anyone redistributing Quest Patcher++ must:
 1. Preserve the original project files without modification.
 2. Include this license in the redistributed copy.
 3. Retain all applicable copyright and attribution notices.
-4. Clearly identify ddhxc as the original copyright holder.
+4. Clearly identify ThatQuestDeveloper as the original copyright holder.
 5. Avoid suggesting that the redistributed copy is an independently developed product.
 6. Provide a reference to the official repository whenever reasonably possible.
 
@@ -68,7 +68,7 @@ Any unauthorized modification, copying, redistribution, rebranding, commercial e
 
 Violations may result in legal consequences.
 
-Where appropriate, ddhxc reserves the right to pursue available remedies, including:
+Where appropriate, ThatQuestDeveloper reserves the right to pursue available remedies, including:
 
 - Issuing formal cease-and-desist notices.
 - Requesting the removal of unauthorized copies, releases, or distributions.
@@ -86,7 +86,7 @@ Quest Patcher++ may contain or depend on third-party libraries, frameworks, and 
 
 Such components remain the property of their respective copyright holders and are governed by their own licensing terms.
 
-This license does not override third-party licenses or claim ownership over materials that do not belong to ddhxc.
+This license does not override third-party licenses or claim ownership over materials that do not belong to ThatQuestDeveloper.
 
 ## 7. No Warranty
 
@@ -104,7 +104,7 @@ Termination does not eliminate any rights or remedies that may otherwise be avai
 
 ## 9. Requests for Authorization
 
-Requests for permission to modify, adapt, reuse, incorporate, commercially distribute, or otherwise use Quest Patcher++ beyond the permissions expressly granted in this license must be submitted directly to ddhxc.
+Requests for permission to modify, adapt, reuse, incorporate, commercially distribute, or otherwise use Quest Patcher++ beyond the permissions expressly granted in this license must be submitted directly to ThatQuestDeveloper.
 
 Written authorization must be obtained before carrying out any activity that requires additional permission.
 
@@ -121,6 +121,6 @@ No person or organization may claim ownership of Quest Patcher++ or its original
 **Quest Patcher++**  
 **Proprietary Distribution License v1.0**
 
-Copyright © 2026 ddhxc. All Rights Reserved.
+Copyright © 2026 ThatQuestDeveloper. All Rights Reserved.
 
 Unauthorized use, modification, or redistribution is not permitted.
