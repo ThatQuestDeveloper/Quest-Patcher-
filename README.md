@@ -5,6 +5,7 @@
 **Project:** Quest Patcher++  
 **Copyright Holder:** ThatQuestDeveloper  
 **License Version:** 1.9
+
 **License Type:** Proprietary / Restricted Distribution
 
 ---
